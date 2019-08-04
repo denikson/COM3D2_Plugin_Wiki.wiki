@@ -61,3 +61,11 @@ private void Update()
 4. If there are no errors you should be able to find your plugin in _LocationOfProject\bin\release_ <br/>
 There will be multiple .dll files make sure to grab the one named after your project.  In my case _COM3D2.GitHubTutorial.Plugin.dll_
 ### Testing the Plugin
+1. Take your plugin.dll and move it to the COM3D2\Sybaris\UnityInjector folder
+2. Launch the game and take a look at the console
+3. Towards the top of the console I can see my script has loaded <img10>
+4. I will now load a save and make note of my money. <img11>
+5. Pressing M displays the debug in the console, yet the money has not updated. <img12>
+6. However, if I travel into the maid screen then back out to the office, the UI has a chance to update my CR balance <img13>
+7. I now have an additional 1,000,000 CR.  The script has worked!
+## Closing
