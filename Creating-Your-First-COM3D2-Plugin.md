@@ -1,5 +1,3 @@
-what even is formatting
-
 ## Foreword
 * This tutorial will be shown using Microsoft Visual Studio Community 2019 as the IDE
 * The plugin is written for COM3D2 1.32.1 + Sybaris 2.1
@@ -22,6 +20,7 @@ what even is formatting
   <img width="500" src="https://i.imgur.com/S8TRkFA.png">
 </p>
 7. Your Visual Studio should now be ready for you to start coding.
+
 ### Writing the Plugin
 1. I will start by adding references to COM3D2.  For the purpose of this tutorial the following references will be enough: <br/>
 <p align="center">
@@ -36,14 +35,16 @@ what even is formatting
   <img width="500" src="https://i.imgur.com/mP3BWg2.png">
 </p>
 4. For this tutorial, I will write a simple script that adds 1,000,000 funds whenever a key is pressed
-5. To listen for the key the Update() method from Unity will be used.  This method runs every frame so it will be perfect to add a key listener inside of it.<br/>
+5. To listen for the key the Update() method from Unity will be used.  This method runs every frame so it will be perfect to add a key listener inside of it.  
+
 ```C#
 private void Update()
 {
 
 }
 ```
-6. Add the key listener. I will be using the **M** key to add money. You are free to pick whatever you want.
+6. Add the key listener. I will be using the **M** key to add money. You are free to pick whatever you want.  
+
 ```C#
 private void Update()
 {
@@ -52,7 +53,8 @@ private void Update()
     }
 }
 ```
-7. Finally, add the line which will give the player money.
+7. Finally, add the line which will give the player money.  
+
 ```C#
 private void Update()
 {
@@ -62,7 +64,9 @@ private void Update()
     }
 }
 ```
+
 8. To ensure the script is working, I will add a debug line.  This way, the plugin will write to the console whenever money is added.
+
 ```C#
 private void Update()
 {
@@ -73,41 +77,57 @@ private void Update()
     }
 }
 ```
-9. Your script should look similar to the following: <br/>
+
+9. Your script should look similar to the following:  
 <p align="center">
   <img width="650" src="https://i.imgur.com/5KSC63Q.png">
 </p>
+
 ### Building the Plugin
 1. When you are satisfied with your script you will need to build it.
 2. Set the solution configuration from Debug to **Release** <br/>
 <p align="center">
   <img width="300" src="https://i.imgur.com/pFriMul.png">
 </p>
-3. Select **Build** then **Build Solution** <br/>
+
+3. Select **Build** then **Build Solution**
+
 <p align="center">
   <img width="300" src="https://i.imgur.com/7A179Rd.png">
 </p>
+
 4. If there are no errors you should be able to find your plugin in _LocationOfProject\bin\release_ <br/>
 There will be multiple .dll files make sure to grab the one named after your project.  In my case _COM3D2.GitHubTutorial.Plugin.dll_
+
 ### Testing the Plugin
 1. Take your plugin.dll and move it to the COM3D2\Sybaris\UnityInjector folder
-2. Launch the game and take a look at the console towards the top of the console I can see my script has loaded <br/>
+
+2. Launch the game and take a look at the console towards the top of the console I can see my script has loaded  
+
 <p align="center">
   <img width="850"src="https://i.imgur.com/fv2fTZJ.png">
 </p>
-4. I will now load a save and make note of my money. <br/>
+
+4. I will now load a save and make note of my money.  
+
 <p align="center">
   <img width="500" src="https://i.imgur.com/IEPaIvG.jpg">
 </p>
-5. Pressing M displays the debug in the console, yet the money has not updated. <br/>
+
+5. Pressing M displays the debug in the console, yet the money has not updated.  
+
 <p align="center">
   <img width="300" src="https://i.imgur.com/eECuYQi.png">
 </p>
-6. However, if I travel into the maid screen then back out to the office, the UI has a chance to update my CR balance <br/>
+
+6. However, if I travel into the maid screen then back out to the office, the UI has a chance to update my CR balance  
+
 <p align="center">
   <img width="300" src="https://i.imgur.com/9TnGpRl.png">
 </p>
-7. I now have an additional 1,000,000 CR.  The script has worked!<br/>
+
+7. I now have an additional 1,000,000 CR.  The script has worked!  
+
 ## Closing
 * The script written above is very simple yet it should help you ease your way into plugin writing for COM3D2
 * It is highly recommended to examine other CM3D2/COM3D2 plugins to see what's possible
