@@ -113,7 +113,7 @@ private void Update()
 2. Set the solution configuration from Debug to **Release**  
     ![Build set to Release.](https://i.imgur.com/pFriMul.png)
 
-3. Select **Build** then **Build Solution**
+3. Select **Build** then **Build Solution**  
     ![Build -> Build Solution in Visual Studio](https://i.imgur.com/7A179Rd.png)
 
 4. If there are no errors you should be able to find your plugin in `LocationOfProject\bin\release`  
