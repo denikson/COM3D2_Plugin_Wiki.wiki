@@ -1,5 +1,5 @@
 ## Foreword
-* This tutorial will be shown using Microsoft Visual Studio Community 2019 as the ID
+* This tutorial will be shown using Microsoft Visual Studio Community 2019 as the IDE
 * The plugin is written for COM3D2 1.32.1 + Sybaris 2.1
 * It is assumed that you have already set up your game to load plugins
 ## Creating the Plugin
@@ -69,3 +69,6 @@ There will be multiple .dll files make sure to grab the one named after your pro
 6. However, if I travel into the maid screen then back out to the office, the UI has a chance to update my CR balance <img13>
 7. I now have an additional 1,000,000 CR.  The script has worked!
 ## Closing
+* The script written above is very simple yet it should help you ease your way into plugin writing for COM3D2
+* It is highly recommended to examine other CM3D2/COM3D2 plugins to see what's possible
+* You can use dnSpy to examine the game's assemblies (eg. Assembly-CSharp.dll) to examine what is going on under the hood with COM3D2's code.
