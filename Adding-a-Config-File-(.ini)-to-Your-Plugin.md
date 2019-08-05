@@ -6,7 +6,7 @@
 * This tutorial will be building off of the guide [Creating Your First COM3D2 UnityInjector Plugin](https://github.com/denikson/COM3D2_Plugin_Wiki/wiki/Creating-Your-First-COM3D2-UnityInjector-Plugin)
 ## Adding the Config File
 ### Prepping the Plugin
-1. First pull up the code from the previous [tutorial](https://github.com/denikson/COM3D2_Plugin_Wiki/wiki/Creating-Your-First-COM3D2-UnityInjector-Plugin)
+1. Pull up the code from the previous [tutorial](https://github.com/denikson/COM3D2_Plugin_Wiki/wiki/Creating-Your-First-COM3D2-UnityInjector-Plugin)
 ```csharp
 using UnityEngine;
 using UnityInjector;
