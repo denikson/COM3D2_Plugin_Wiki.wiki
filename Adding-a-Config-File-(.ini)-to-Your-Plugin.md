@@ -37,6 +37,7 @@ namespace COM3D2.GitHubTutorial.Plugin
 using UnityEngine;
 using UnityInjector;
 using UnityInjector.Attributes;
+using ExIni;
 
 namespace COM3D2.GitHubTutorial.Plugin
 {
@@ -67,6 +68,7 @@ namespace COM3D2.GitHubTutorial.Plugin
 using UnityEngine;
 using UnityInjector;
 using UnityInjector.Attributes;
+using ExIni;
 
 namespace COM3D2.GitHubTutorial.Plugin
 {
