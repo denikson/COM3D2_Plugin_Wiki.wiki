@@ -1,4 +1,3 @@
-### WIP
 ## Foreword
 * This tutorial will be shown using Microsoft Visual Studio Community 2019 as the IDE
 * The plugin is written for COM3D2 1.32.1 + Sybaris 2.1
@@ -202,3 +201,17 @@ private void Awake()
 GameMain.Instance.CharacterMgr.status.money = GameMain.Instance.CharacterMgr.status.money + CR;
 ```
 7. Build the plugin and place it so it can be loaded into COM3D2.
+### Testing
+1. Open the game and check the console to make sure the plugin has loaded.<br/>
+    ![The plugin reported as loaded in UnityInjector console](https://i.imgur.com/fv2fTZJ.png)
+2. Load a save and make note of your money.<br/>
+    ![The game shows about 44M CR](https://i.imgur.com/7OzoiLo.png)
+3. Press <kbd>M</kbd> and make sure you see the debug in console.<br/>
+    ![Console message displayed, yet the game still displays 44M CR](https://i.imgur.com/DYTXtfR.png)
+4. Like before, we must enter the maid screen and come back to the office so the UI can update.<br/>
+    ![After updating I have 49M CR](https://i.imgur.com/DJ8jx2k.png)
+5. The script has given me an additional 5000000 CR which was the value listed in the config file.  It works!
+## Closing
+* It is highly recommended to examine other CM3D2/COM3D2 plugins to see what's possible
+* You can use dnSpy to examine the game's assemblies (eg. Assembly-CSharp.dll) to examine what is going on under the hood with COM3D2's code.
+* For more advanced information on UnityInjector configs, check out the [guide on UmaiUmeUnion webpage](http://umaiumeunion.github.io/guides_unityinjector/04_plugin_configurations).
