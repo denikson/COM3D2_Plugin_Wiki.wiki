@@ -122,13 +122,14 @@ private void LoadConfig()
 
 }
 ```
-2. Add an IniKey which will summon a small computer fairy who will navigate through your hard drive and eventually find the appropriate INI file.  It will gather the data from the file and bring it back to the plugin so it can function correctly.  (I don't know how to explain this please help)
+2. Next, define `IniKey` to get access to a value in the config.
 ```csharp
 private void LoadConfig()
 {
     IniKey key = Preferences["Settings"]["CR_Amount"];
 }
 ```
+    The created `key` will refer to property `CR_Amount` inside the `Settings` section that we defined earlier.
 3. Finally I will add some error checking so the script will not fail if the INI cannot be read.
 ```csharp
 private void LoadConfig()
